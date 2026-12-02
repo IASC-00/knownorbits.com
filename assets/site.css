@@ -275,3 +275,4 @@ body:has(.lk) { background: var(--night); color: var(--paper); }
 .rows a { font-weight: 600; }
 .rows .dim { display: block; font-size: 0.875rem; margin-top: 0.25rem; }
 .sources-line { font-size: 0.8125rem; color: var(--dim); }
+.tile.sq { aspect-ratio: 1; }
