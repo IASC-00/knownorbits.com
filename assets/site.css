@@ -277,6 +277,18 @@ body:has(.lk) { background: var(--night); color: var(--paper); }
 .sources-line { font-size: 0.8125rem; color: var(--dim); }
 .tile.sq { aspect-ratio: 1; }
 
+/* Book page (/books/the-2027-night-sky/): cover beside the intro, real book pages in a row */
+.book-top { display: grid; gap: 2rem; align-items: start; }
+.book-top .cover-img img { display: block; width: 100%; max-width: 16rem; height: auto; }
+@media (min-width: 48rem) { .book-top { grid-template-columns: 16rem minmax(0, 1fr); } }
+.pages { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 1.5rem 0.75rem; }
+.pages li { margin: 0; max-width: none; }
+.pages figure { margin: 0; }
+@media (min-width: 48rem) { .pages { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.pages img, .freebie img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.freebie img { max-width: 14rem; }
+.freebie { display: grid; gap: 1.5rem; align-items: start; }
+@media (min-width: 48rem) { .freebie { grid-template-columns: 12rem minmax(0, 1fr); } }
 /* Video pages (/videos/<slug>/): number, title and date, the player beside them on wide screens, then the text. */
 .vp { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 clamp(2rem, 5vw, 4.5rem); max-width: 64rem; }
 .key-num { margin: 0 0 1rem; max-width: none; }
